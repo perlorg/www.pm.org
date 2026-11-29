@@ -612,7 +612,7 @@
     <web>http://dayton.pm.org/</web>
     <date type="inception">19990801</date>
   </group>
-  <group id="27" status="active">
+  <group id="27" status="inactive">
     <name>DC.pm</name>
     <location>
       <city>Washington</city>
@@ -1673,7 +1673,7 @@
     </mailing_list>
     <date type="inception">19990331</date>
   </group>
-  <group id="74" status="active">
+  <group id="74" status="inactive">
     <name>Philadelphia.pm</name>
     <location>
       <city>Philadelphia</city>
@@ -5158,7 +5158,7 @@
     </mailing_list>
     <date type="inception">19991024</date>
   </group>
-  <group id="233" status="active">
+  <group id="233" status="inactive">
     <name>Oslo.pm</name>
     <location>
       <city>Oslo</city>
