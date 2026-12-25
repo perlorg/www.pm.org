@@ -144,14 +144,19 @@ func TestHandlerInactiveGroup(t *testing.T) {
 }
 
 func TestHandlerMisdirectedRequest(t *testing.T) {
-	pm, err := readPerlMongers("../perl_mongers.xml")
-	if err != nil {
-		t.Fatalf("failed to load perl_mongers.xml: %v", err)
+	pm := &PerlMongers{
+		Groups: []Group{
+			{
+				Name:   "zztestloop.pm",
+				Status: "active",
+				Web:    "https://zztestloop.pm.org/",
+			},
+		},
 	}
 
 	h := &handler{pm: pm, log: testLogger()}
 
-	// Test the zztestloop.pm group which has a pm.org URL
+	// Test a group whose web URL points back to pm.org
 	req := httptest.NewRequest(http.MethodGet, "/", nil)
 	req.Host = "zztestloop.pm.org"
 	w := httptest.NewRecorder()
